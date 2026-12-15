@@ -21,7 +21,6 @@ const Clock = () => {
     const formattedDate = `${monthNames[now.getMonth()]}-${String(now.getDate()).padStart(2, '0')}, ${now.getFullYear()}`;
     const weekday = weekdayNames[now.getDay()];
 
-    // console.log(timezones[0].cities[4].names);
     return (
         <>
             <div id='date' className='onlypc'>

@@ -40,6 +40,13 @@ main {
     height: 78vh;
 }
 
+.flag {
+    width: 50px;
+    padding-left: 1rem;
+    padding-right: 0.5rem;
+    vertical-align: text-top;
+}
+
 @media (min-width: 1201px) {
     body {
         padding: 30px 0 0 0;

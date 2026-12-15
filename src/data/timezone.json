@@ -4,192 +4,402 @@
         "cities": [
             {
                 "tz": -11,
-                "names": [
-                    "🇦🇸 Pago Pago"
+                "cityCountry": [
+                    {
+                        "name": "Pago Pago",
+                        "country": "as"
+                    }
                 ]
             },
             {
                 "tz": -10,
-                "names": [
-                    "🇺🇸 Honolulu"
+                "cityCountry": [
+                    {
+                        "name": "Honolulu",
+                        "country": "us"
+                    }
                 ]
             },
             {
                 "tz": -9,
-                "names": [
-                    "🇺🇸 Anchorage",
-                    "🇺🇸 Fairbanks"
+                "cityCountry": [
+                    {
+                        "name": "Anchorage",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Fairbanks",
+                        "country": "us"
+                    }
                 ]
             },
             {
                 "tz": -8,
-                "names": [
-                    "🇺🇸 Los Angeles",
-                    "🇺🇸 San Francisco",
-                    "🇺🇸 Seattle",
-                    "🇨🇦 Vancouver"
+                "cityCountry": [
+                    {
+                        "name": "Los Angeles",
+                        "country": "us"
+                    },
+                    {
+                        "name": "San Francisco",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Seattle",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Vancouver",
+                        "country": "ca"
+                    }
                 ]
             },
             {
                 "tz": -7,
-                "names": [
-                    "🇺🇸 Denver",
-                    "🇺🇸 Phoenix",
-                    "🇨🇦 Calgary",
-                    "🇨🇦 Edmonton"
+                "cityCountry": [
+                    {
+                        "name": "Denver",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Phoenix",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Calgory",
+                        "country": "ca"
+                    },
+                    {
+                        "name": "Edmonton",
+                        "country": "ca"
+                    }
                 ]
             },
             {
                 "tz": -6,
-                "names": [
-                    "🇺🇸 Chicago",
-                    "🇲🇽 Mexico City",
-                    "🇺🇸 San Jose"
+                "cityCountry": [
+                    {
+                        "name": "Chicago",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Mexico City",
+                        "country": "mx"
+                    },
+                    {
+                        "name": "San Jose",
+                        "country": "us"
+                    }
                 ]
             },
             {
                 "tz": -5,
-                "names": [
-                    "🇺🇸 New York",
-                    "🇨🇦 Toronto",
-                    "🇺🇸 Miami"
+                "cityCountry": [
+                    {
+                        "name": "New York",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Miami",
+                        "country": "us"
+                    },
+                    {
+                        "name": "Toronto",
+                        "country": "ca"
+                    }
                 ]
             },
             {
                 "tz": -4,
-                "names": [
-                    "🇨🇱 Santiago"
+                "cityCountry": [
+                    {
+                        "name": "Santiago",
+                        "country": "cl"
+                    }
                 ]
             },
             {
                 "tz": -3,
-                "names": [
-                    "🇧🇷 Sao Paulo",
-                    "🇧🇷 Brasilia"
+                "cityCountry": [
+                    {
+                        "name": "Sao Paulo",
+                        "country": "br"
+                    },
+                    {
+                        "name": "Brasilia",
+                        "country": "br"
+                    }
                 ]
             },
             {
                 "tz": -2,
-                "names": [
-                    "🇵🇲 Saint-Pierre"
+                "cityCountry": [
+                    {
+                        "name": "Saint-Pierre",
+                        "country": "pm"
+                    }
                 ]
             },
             {
                 "tz": -1,
-                "names": [
-                    "🇨🇻 Praia"
+                "cityCountry": [
+                    {
+                        "name": "Praia",
+                        "country": "cv"
+                    }
                 ]
             },
             {
                 "tz": 0,
-                "names": [
-                    "🇬🇧 London",
-                    "🇮🇪 Dublin",
-                    "🇵🇹 Lisbon"
+                "cityCountry": [
+                    {
+                        "name": "London",
+                        "country": "gb"
+                    },
+                    {
+                        "name": "Dublin",
+                        "country": "ie"
+                    },
+                    {
+                        "name": "Lisbon",
+                        "country": "pt"
+                    }
                 ]
             },
             {
                 "tz": 1,
-                "names": [
-                    "🇩🇪 Berlin",
-                    "🇳🇱 Amsterdam",
-                    "🇧🇪 Brussels",
-                    "🇭🇺 Budapest",
-                    "🇪🇸 Madrid",
-                    "🇫🇷 Paris",
-                    "🇸🇪 Stockholm",
-                    "🇮🇹 Rome",
-                    "🇨🇿 Prague",
-                    "🇵🇱 Warsaw"
+                "cityCountry": [
+                    {
+                        "name": "Berlin",
+                        "country": "de"
+                    },
+                    {
+                        "name": "Amsterdam",
+                        "country": "nl"
+                    },
+                    {
+                        "name": "Brussels",
+                        "country": "be"
+                    },
+                    {
+                        "name": "Budapest",
+                        "country": "hu"
+                    },
+                    {
+                        "name": "Madrid",
+                        "country": "es"
+                    },
+                    {
+                        "name": "Paris",
+                        "country": "fr"
+                    },
+                    {
+                        "name": "Stockholm",
+                        "country": "se"
+                    },
+                    {
+                        "name": "Rome",
+                        "country": "it"
+                    },
+                    {
+                        "name": "Prague",
+                        "country": "cz"
+                    },
+                    {
+                        "name": "Warsaw",
+                        "country": "pl"
+                    }
                 ]
             },
             {
                 "tz": 2,
-                "names": [
-                    "🇬🇷 Athens",
-                    "🇺🇦 Kyiv",
-                    "🇫🇮 Helsinki",
-                    "🇮🇱 Jerusalem",
-                    "🇪🇬 Cairo"
+                "cityCountry": [
+                    {
+                        "name": "Athens",
+                        "country": "gr"
+                    },
+                    {
+                        "name": "Kyiv",
+                        "country": "ua"
+                    },
+                    {
+                        "name": "Helsinki",
+                        "country": "fi"
+                    },
+                    {
+                        "name": "Jerusalem",
+                        "country": "il"
+                    },
+                    {
+                        "name": "Cairo",
+                        "country": "eg"
+                    }
                 ]
             },
             {
                 "tz": 3,
-                "names": [
-                    "🇷🇺 Moscow",
-                    "🇹🇷 Istanbul",
-                    "🇶🇦 Doha"
+                "cityCountry": [
+                    {
+                        "name": "Moscow",
+                        "country": "ru"
+                    },
+                    {
+                        "name": "Istanbul",
+                        "country": "tr"
+                    },
+                    {
+                        "name": "Doha",
+                        "country": "qa"
+                    }
                 ]
             },
             {
                 "tz": 4,
-                "names": [
-                    "🇦🇪 Dubai"
+                "cityCountry": [
+                    {
+                        "name": "Dubai",
+                        "country": "ae"
+                    }
                 ]
             },
             {
                 "tz": 5,
-                "names": [
-                    "🇵🇰 Karachi",
-                    "🇺🇿 Tashkent",
-                    "🇰🇿 Almaty"
+                "cityCountry": [
+                    {
+                        "name": "Karachi",
+                        "country": "pk"
+                    },
+                    {
+                        "name": "Tashkent",
+                        "country": "uz"
+                    },
+                    {
+                        "name": "Almaty",
+                        "country": "kz"
+                    }
                 ]
             },
             {
                 "tz": 6,
-                "names": [
-                    "🇧🇩 Dhaka"
+                "cityCountry": [
+                    {
+                        "name": "Dhaka",
+                        "country": "bd"
+                    }
                 ]
             },
             {
                 "tz": 7,
-                "names": [
-                    "🇹🇭 Bangkok",
-                    "🇻🇳 Hanoi",
-                    "🇮🇩 Jakarta"
+                "cityCountry": [
+                    {
+                        "name": "Bangkok",
+                        "country": "th"
+                    },
+                    {
+                        "name": "Hanoi",
+                        "country": "vn"
+                    },
+                    {
+                        "name": "Jakarta",
+                        "country": "id"
+                    }
                 ]
             },
             {
                 "tz": 8,
-                "names": [
-                    "🇭🇰 Hong Kong",
-                    "🇹🇼 Taipei",
-                    "🇹🇼 Kaohsiung",
-                    "🇸🇬 Singapore",
-                    "🇲🇾 Kuala Lumpur"
+                "cityCountry": [
+                    {
+                        "name": "Hong Kong",
+                        "country": "hk"
+                    },
+                    {
+                        "name": "Taipei",
+                        "country": "tw"
+                    },
+                    {
+                        "name": "Kaohsiung",
+                        "country": "tw"
+                    },
+                    {
+                        "name": "Singapore",
+                        "country": "sg"
+                    },
+                    {
+                        "name": "Kuala Lumpur",
+                        "country": "my"
+                    }
                 ]
             },
             {
                 "tz": 9,
-                "names": [
-                    "🇯🇵 Tokyo",
-                    "🇯🇵 Osaka",
-                    "🇯🇵 Yokohama",
-                    "🇯🇵 Kyoto",
-                    "🇯🇵 Nara",
-                    "🇰🇷 Seoul",
-                    "🇰🇷 Busan"
+                "cityCountry": [
+                    {
+                        "name": "Tokyo",
+                        "country": "jp"
+                    },
+                    {
+                        "name": "Osaka",
+                        "country": "jp"
+                    },
+                    {
+                        "name": "Yokohama",
+                        "country": "jp"
+                    },
+                    {
+                        "name": "Kyoto",
+                        "country": "jp"
+                    },
+                    {
+                        "name": "Nara",
+                        "country": "jp"
+                    },
+                    {
+                        "name": "Seoul",
+                        "country": "kr"
+                    },
+                    {
+                        "name": "Busan",
+                        "country": "kr"
+                    }
                 ]
             },
             {
                 "tz": 10,
-                "names": [
-                    "🇦🇺 Sydney",
-                    "🇦🇺 Melbourne",
-                    "🇦🇺 Brisbane"
+                "cityCountry": [
+                    {
+                        "name": "Sydney",
+                        "country": "au"
+                    },
+                    {
+                        "name": "Melbourne",
+                        "country": "au"
+                    },
+                    {
+                        "name": "Brisbane",
+                        "country": "au"
+                    }
                 ]
             },
             {
                 "tz": 11,
-                "names": [
-                    "🇸🇧 Honiara"
+                "cityCountry": [
+                    {
+                        "name": "Honiara",
+                        "country": "sb"
+                    }
                 ]
             },
             {
                 "tz": 12,
-                "names": [
-                    "🇳🇿 Wellington",
-                    "🇳🇿 Auckland"
+                "cityCountry": [
+                    {
+                        "name": "Wellington",
+                        "country": "nz"
+                    },
+                    {
+                        "name": "Auckland",
+                        "country": "nz"
+                    }
                 ]
             }
         ]
