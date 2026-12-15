@@ -6,7 +6,7 @@ export default defineConfig({
   plugins: [react()],
   base: '/', // 确保打包后的资源路径是相对路径
   build: {
-    outDir: 'docs', // 将输出目录改为 docs
+    outDir: 'dist', // 将输出目录改为 docs
     emptyOutDir: true,
   }
 })
