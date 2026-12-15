@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/set-state-in-effect */
 import { useState, useEffect } from 'react';
 import timezones from "../data/timezone.json";
 import AnalogClock from './AnalogClock';
@@ -14,16 +15,18 @@ const Greeting = () => {
         return () => clearInterval(utcClock);
     }, []);
 
-    useEffect(() => {
-        // eslint-disable-next-line react-hooks/set-state-in-effect, react-hooks/immutability
-        setMorCity(getMorCityName(utc).name);
-        setMorCountry(getMorCityName(utc).country);
-    }, [utc]);
-
     function getMorCityName(utcH) {
         const cities = timezones[0].cities[(18 - utcH + 24) % 24].cityCountry;
         return cities[Math.floor(Math.random() * cities.length)];
     }
+
+    useEffect(() => {
+        const city = getMorCityName(utc);
+        setMorCity(city.name);
+        setMorCountry(city.country);
+    }, [utc]);
+
+
 
     return (
         <div className='header'>
