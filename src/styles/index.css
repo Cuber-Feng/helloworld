@@ -17,7 +17,7 @@
     --text-color: #ffffff;
     --footer-bg: #1e1e1e;
     --clock: white;
-    --date-color: lightgoldenrodyellow;
+    --date-color: #f1f1f1;
     --scroll-bg: #333;
     --scroll: linear-gradient(180deg, #878787, #535353);
     --scroll-hover: linear-gradient(180deg, #c2c2c2, #7b7b7b);
@@ -141,10 +141,18 @@ footer p {
     unicode-range: U+1F1E6-1F1FF, U+1F3F4, U+E0062-E0063, U+E0065, U+E0067, U+E006C, U+E006E, U+E0073, U+E0077, U+E007F;
 }
 
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    width: 100%;
+}
+
 #greet {
     font-size: 50px;
     font-family: "Gill Sans", "Twemoji Country Flags", "JoyPixels", "Segoe UI Emoji", sans-serif;
-    padding-bottom: 1rem;
 }
 
 
@@ -212,6 +220,11 @@ footer p {
 
     #clock {
         font-size: 3.2rem;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
     }
 
     #greet {

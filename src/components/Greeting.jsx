@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import timezones from "../data/timezone.json";
+import AnalogClock from './AnalogClock';
 
 const Greeting = () => {
     const [utc, setUTC] = useState((new Date()).getUTCHours());
@@ -33,9 +34,9 @@ const Greeting = () => {
 
     // console.log(timezones[0].cities[4].names);
     return (
-        <div>
-            <div id='greet'>Good Morning, {morningCity}</div>
-            {/* <div style={{ fontSize: '30px' }}>Good Night, {nightCity}</div> */}
+        <div className='header'>
+            <AnalogClock />
+            <div id='greet'>Good Morning {morningCity}</div>
         </div>
     );
 };

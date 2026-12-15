@@ -1,10 +1,11 @@
-import Clock from './Clock';
+import Calendar from './Calendar';
 
 const Banner = () => {
     return (
-        <footer>
-            <Clock />
+        <footer>    
+            <Calendar />
             <p>寧鳴而死，不默而生</p>
+            
         </footer>
     );
 };

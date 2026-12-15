@@ -1,0 +1,7 @@
+.analogclock {
+  --face-bg: transparent;
+  --stroke-main: #1f2937;
+  --second-hand: #e11d48;
+  width: 3.5rem;
+  height: 3.5rem;
+}
