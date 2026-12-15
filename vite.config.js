@@ -4,9 +4,9 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/', // 确保打包后的资源路径是相对路径
+  base: '/',
   build: {
-    outDir: 'dist', // 将输出目录改为 docs
+    outDir: 'dist',
     emptyOutDir: true,
   }
 })
